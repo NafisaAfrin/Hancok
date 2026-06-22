@@ -1,0 +1,111 @@
+/* All Common Css Start  */
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+    font-family: "Oswald", sans-serif;
+
+}
+ul,ol{
+    list-style-type: none;
+}
+a,a:hover{
+    text-decoration: none;
+    display: inline-block;
+}
+h1,h2,h3,h4,h5,h6,p{
+    margin: 0;
+    padding: 0;
+    line-height: 0.8;
+}
+/* All Common css End  */
+/* Header Part Start  */
+.navbar{
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+}
+.navSocial{
+  display: flex;
+  column-gap: 10px;
+  align-items: center;
+}
+.navSocial i {
+  font-size: 25px;
+  color: #DDDDDD;
+}
+.navSocial h3 i{
+  font-size: 16px;
+  margin-right: 5px;
+}
+.navSocial h3{
+   color: #DDDDDD;
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Oswald", sans-serif;
+}
+.nav-link{
+  color: #DDDDDD;
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Oswald", sans-serif;
+  transition: 0.4s;
+}
+.nav-link :hover{
+  color:#ff4655 ;
+}
+/* Header Part End  */
+/* Banner Part Start  */
+#bannerpart{
+  padding-top: 350px;
+  padding-bottom: 100px;
+  background: url(../images/Group\ 3.png);
+  background-repeat: no-repeat;
+  background-position:center ;
+  background-size: cover;
+  font-family: "Oswald", sans-serif;
+}
+.bannerinfo {
+  position: relative;
+}
+
+.bannerinfo h2 {
+    padding-top: 30px;
+  padding-bottom: 140px;
+  font-size: 60px;
+  font-weight: 400;
+   color: #ffffff !important;
+  font-family: "Oswald", sans-serif;
+
+}
+
+.bannerinfo h1 {
+  padding-top: 30px;
+  padding-bottom: 140px;
+  font-size: 80px;
+  font-weight: 600;
+  color: #ffffff !important;
+  font-family: "Oswald", sans-serif;
+ m
+}
+
+.bannerinfo a {
+padding: 15px 25px;
+  background: white;
+  color: black;
+  margin-top: 125px;
+  margin-bottom: 300px;
+  font-size: 16px;
+  font-weight: 400;
+}
+.bannerinfo i{
+  display: flex !important;
+  padding-top:3px  ;
+  font-size: 30px;
+  color: #fff;
+
+
+}
+/* Banner Part End  */
